@@ -1,0 +1,6 @@
+🔑 CONEXIÓN POSTGRES
+Host: localhost
+Puerto: 5432
+Database: postgres (inicial)
+Usuario: postgres
+Password: admin123
